@@ -31,12 +31,14 @@ Manual functional and exploratory testing portfolio project covering the core e-
 ```text
 saucedemo-manual-qa-portfolio/
 ├── README.md
-├── docs/
+├── test-plan/
 │   └── test-plan.pdf
 ├── test-cases/
-│   └── swag-labs-test-cases.xlsx
-├── defects/
-│   ├── bug-report.xlsx
+│   └── Test-cases.xlsx
+├── bug-report/
 │   └── screenshots/
-└── jira/
-    └── board-overview.png
+│   └── bug-report.xlsx
+├── jira-workflow/
+|   └── board-overview.png
+|   └── board-overview.png
+
